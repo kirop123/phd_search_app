@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # One-time run (for testing)
+  phd-search:
+    build: .
+    container_name: phd-search
+    volumes:
+      - ./data:/app/data
+      - ./config.py:/app/config.py:ro
+    env_file:
+      - .env
+    restart: "no"
+
+  # Scheduler service that runs twice weekly (Mon & Thu at 9 AM)
+  phd-scheduler:
+    build: .
+    container_name: phd-scheduler
+    volumes:
+      - ./data:/app/data
+      - ./config.py:/app/config.py:ro
+    env_file:
+      - .env
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        echo "PhD Search Scheduler started"
+        while true; do
+          DOW=$$(date +%u)
+          HOUR=$$(date +%H)
+          
+          if [ "$$DOW" = "1" ] || [ "$$DOW" = "4" ]; then
+            if [ "$$HOUR" = "09" ]; then
+              echo "Running PhD search at $$(date)"
+              python /app/phd_search.py
+              sleep 3600
+            fi
+          fi
+          
+          sleep 1800
+        done
+    restart: unless-stopped

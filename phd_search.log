@@ -1,0 +1,125 @@
+2026-01-30 17:46:37,448 - INFO - ==================================================
+2026-01-30 17:46:37,449 - INFO - Starting PhD Opportunity Search
+2026-01-30 17:46:37,449 - INFO - ==================================================
+2026-01-30 17:46:38,321 - INFO - Found 0 results for: data science PhD site:findaphd.com
+2026-01-30 17:46:41,471 - INFO - Found 0 results for: data science PhD site:scholarshipsads.com
+2026-01-30 17:46:46,801 - INFO - Found 0 results for: data science PhD site:opportunitiesforafricans.com
+2026-01-30 17:46:51,093 - INFO - Found 0 results for: data science PhD site:scholarship-positions.com
+2026-01-30 17:46:55,390 - INFO - Found 0 results for: data science PhD site:academics.com
+2026-01-30 17:46:59,502 - INFO - Found 0 results for: machine learning PhD site:findaphd.com
+2026-01-30 17:47:04,539 - INFO - Found 0 results for: machine learning PhD site:scholarshipsads.com
+2026-01-30 17:47:08,311 - INFO - Found 0 results for: machine learning PhD site:opportunitiesforafricans.com
+2026-01-30 17:47:12,691 - INFO - Found 0 results for: machine learning PhD site:scholarship-positions.com
+2026-01-30 17:47:18,496 - INFO - Found 0 results for: machine learning PhD site:academics.com
+2026-01-30 17:47:22,986 - INFO - Found 0 results for: earth observation PhD site:findaphd.com
+2026-01-30 17:47:28,260 - INFO - Found 0 results for: earth observation PhD site:scholarshipsads.com
+2026-01-30 17:47:33,287 - INFO - Found 0 results for: earth observation PhD site:opportunitiesforafricans.com
+2026-01-30 17:47:36,815 - INFO - Found 0 results for: earth observation PhD site:scholarship-positions.com
+2026-01-30 17:47:39,713 - INFO - Found 0 results for: earth observation PhD site:academics.com
+2026-01-30 17:47:45,277 - INFO - Found 0 results for: geospatial PhD site:findaphd.com
+2026-01-30 17:47:50,408 - INFO - Found 0 results for: geospatial PhD site:scholarshipsads.com
+2026-01-30 17:47:53,696 - INFO - Found 0 results for: geospatial PhD site:opportunitiesforafricans.com
+2026-01-30 17:47:57,627 - INFO - Found 0 results for: geospatial PhD site:scholarship-positions.com
+2026-01-30 17:48:02,098 - INFO - Found 0 results for: geospatial PhD site:academics.com
+2026-01-30 17:48:06,730 - INFO - Found 0 results for: remote sensing PhD site:findaphd.com
+2026-01-30 17:48:11,091 - INFO - Found 0 results for: remote sensing PhD site:scholarshipsads.com
+2026-01-30 17:48:16,022 - INFO - Found 0 results for: remote sensing PhD site:opportunitiesforafricans.com
+2026-01-30 17:48:19,751 - INFO - Found 0 results for: remote sensing PhD site:scholarship-positions.com
+2026-01-30 17:48:24,338 - INFO - Found 0 results for: remote sensing PhD site:academics.com
+2026-01-30 17:48:28,575 - INFO - Found 0 results for: space science PhD site:findaphd.com
+2026-01-30 17:48:31,920 - INFO - Found 0 results for: space science PhD site:scholarshipsads.com
+2026-01-30 17:48:36,730 - INFO - Found 0 results for: space science PhD site:opportunitiesforafricans.com
+2026-01-30 17:48:40,196 - INFO - Found 0 results for: space science PhD site:scholarship-positions.com
+2026-01-30 17:48:43,691 - INFO - Found 0 results for: space science PhD site:academics.com
+2026-01-30 17:48:46,964 - INFO - Found 0 results for: GIS PhD scholarship site:findaphd.com
+2026-01-30 17:48:51,103 - INFO - Found 0 results for: GIS PhD scholarship site:scholarshipsads.com
+2026-01-30 17:48:54,106 - INFO - Found 0 results for: GIS PhD scholarship site:opportunitiesforafricans.com
+2026-01-30 17:48:59,208 - INFO - Found 0 results for: GIS PhD scholarship site:scholarship-positions.com
+2026-01-30 17:49:04,400 - INFO - Found 0 results for: GIS PhD scholarship site:academics.com
+2026-01-30 17:49:09,469 - INFO - Found 0 results for: satellite data PhD site:findaphd.com
+2026-01-30 17:49:14,956 - INFO - Found 0 results for: satellite data PhD site:scholarshipsads.com
+2026-01-30 17:49:18,776 - INFO - Found 0 results for: satellite data PhD site:opportunitiesforafricans.com
+2026-01-30 17:49:24,383 - INFO - Found 0 results for: satellite data PhD site:scholarship-positions.com
+2026-01-30 17:49:27,924 - INFO - Found 0 results for: satellite data PhD site:academics.com
+2026-01-30 17:49:31,822 - INFO - Total results found: 0
+2026-01-30 17:49:31,824 - INFO - New opportunities added to database: 0
+2026-01-30 17:49:31,824 - INFO - No new opportunities to send.
+2026-01-30 17:49:31,824 - INFO - Search complete.
+2026-01-30 18:02:05,644 - INFO - ==================================================
+2026-01-30 18:02:05,644 - INFO - Starting PhD Opportunity Search
+2026-01-30 18:02:05,644 - INFO - ==================================================
+2026-01-30 18:02:06,219 - ERROR - FindAPhD error for 'data science PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=data%20science%20PhD
+2026-01-30 18:02:19,192 - INFO - ScholarshipDB: Found 0 for 'data science PhD'
+2026-01-30 18:02:23,634 - ERROR - AcademicPositions error for 'data science PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=data%20science%20PhD&jobType=phd
+2026-01-30 18:02:37,808 - INFO - OpportunitiesForAfricans: Found 10 for 'data science PhD'
+2026-01-30 18:02:41,101 - ERROR - FindAPhD error for 'machine learning PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=machine%20learning%20PhD
+2026-01-30 18:03:00,776 - INFO - ScholarshipDB: Found 0 for 'machine learning PhD'
+2026-01-30 18:03:03,435 - ERROR - AcademicPositions error for 'machine learning PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=machine%20learning%20PhD&jobType=phd
+2026-01-30 18:03:11,162 - INFO - OpportunitiesForAfricans: Found 10 for 'machine learning PhD'
+2026-01-30 18:03:14,174 - ERROR - FindAPhD error for 'earth observation PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=earth%20observation%20PhD
+2026-01-30 18:03:25,599 - INFO - ScholarshipDB: Found 0 for 'earth observation PhD'
+2026-01-30 18:03:29,438 - ERROR - AcademicPositions error for 'earth observation PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=earth%20observation%20PhD&jobType=phd
+2026-01-30 18:03:36,167 - INFO - OpportunitiesForAfricans: Found 8 for 'earth observation PhD'
+2026-01-30 18:03:39,702 - ERROR - FindAPhD error for 'geospatial PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=geospatial%20PhD
+2026-01-30 18:03:56,624 - INFO - ScholarshipDB: Found 0 for 'geospatial PhD'
+2026-01-30 18:04:00,660 - ERROR - AcademicPositions error for 'geospatial PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=geospatial%20PhD&jobType=phd
+2026-01-30 18:04:07,884 - INFO - OpportunitiesForAfricans: Found 10 for 'geospatial PhD'
+2026-01-30 18:04:10,896 - ERROR - FindAPhD error for 'remote sensing PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=remote%20sensing%20PhD
+2026-01-30 18:04:17,806 - INFO - ScholarshipDB: Found 0 for 'remote sensing PhD'
+2026-01-30 18:04:21,916 - ERROR - AcademicPositions error for 'remote sensing PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=remote%20sensing%20PhD&jobType=phd
+2026-01-30 18:04:28,475 - INFO - OpportunitiesForAfricans: Found 10 for 'remote sensing PhD'
+2026-01-30 18:04:31,786 - ERROR - FindAPhD error for 'space science PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=space%20science%20PhD
+2026-01-30 18:04:43,901 - INFO - ScholarshipDB: Found 0 for 'space science PhD'
+2026-01-30 18:04:47,610 - ERROR - AcademicPositions error for 'space science PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=space%20science%20PhD&jobType=phd
+2026-01-30 18:04:54,503 - INFO - OpportunitiesForAfricans: Found 10 for 'space science PhD'
+2026-01-30 18:04:58,387 - ERROR - FindAPhD error for 'GIS PhD scholarship': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=GIS%20PhD%20scholarship
+2026-01-30 18:05:20,264 - INFO - ScholarshipDB: Found 0 for 'GIS PhD scholarship'
+2026-01-30 18:05:23,909 - ERROR - AcademicPositions error for 'GIS PhD scholarship': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=GIS%20PhD%20scholarship&jobType=phd
+2026-01-30 18:05:35,124 - INFO - OpportunitiesForAfricans: Found 10 for 'GIS PhD scholarship'
+2026-01-30 18:05:38,166 - ERROR - FindAPhD error for 'satellite data PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=satellite%20data%20PhD
+2026-01-30 18:05:56,554 - INFO - ScholarshipDB: Found 0 for 'satellite data PhD'
+2026-01-30 18:06:00,617 - ERROR - AcademicPositions error for 'satellite data PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=satellite%20data%20PhD&jobType=phd
+2026-01-30 18:06:06,623 - INFO - OpportunitiesForAfricans: Found 6 for 'satellite data PhD'
+2026-01-30 18:06:08,637 - INFO - Total results found: 74
+2026-01-30 18:06:08,935 - INFO - New opportunities added: 55
+2026-01-30 18:06:12,327 - INFO - Email sent with 55 opportunities.
+2026-01-30 18:06:12,335 - INFO - Search complete.
+2026-01-30 18:15:53,513 - INFO - ==================================================
+2026-01-30 18:15:53,514 - INFO - Starting PhD Opportunity Search
+2026-01-30 18:15:53,514 - INFO - ==================================================
+2026-01-30 18:15:54,077 - ERROR - FindAPhD error for 'data science PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=data%20science%20PhD
+2026-01-30 18:16:16,111 - INFO - ScholarshipDB: Found 0 for 'data science PhD'
+2026-01-30 18:16:19,846 - ERROR - AcademicPositions error for 'data science PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=data%20science%20PhD&jobType=phd
+2026-01-30 18:16:25,973 - INFO - OpportunitiesForAfricans: Found 6 for 'data science PhD'
+2026-01-30 18:16:29,186 - ERROR - FindAPhD error for 'machine learning PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=machine%20learning%20PhD
+2026-01-30 18:16:48,897 - INFO - ScholarshipDB: Found 0 for 'machine learning PhD'
+2026-01-30 18:16:51,480 - ERROR - AcademicPositions error for 'machine learning PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=machine%20learning%20PhD&jobType=phd
+2026-01-30 18:16:57,627 - INFO - OpportunitiesForAfricans: Found 10 for 'machine learning PhD'
+2026-01-30 18:17:01,805 - ERROR - FindAPhD error for 'earth observation PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=earth%20observation%20PhD
+2026-01-30 18:17:12,636 - INFO - ScholarshipDB: Found 0 for 'earth observation PhD'
+2026-01-30 18:17:16,223 - ERROR - AcademicPositions error for 'earth observation PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=earth%20observation%20PhD&jobType=phd
+2026-01-30 18:17:22,753 - INFO - OpportunitiesForAfricans: Found 5 for 'earth observation PhD'
+2026-01-30 18:17:25,682 - ERROR - FindAPhD error for 'geospatial PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=geospatial%20PhD
+2026-01-30 18:17:40,983 - INFO - ScholarshipDB: Found 0 for 'geospatial PhD'
+2026-01-30 18:17:44,321 - ERROR - AcademicPositions error for 'geospatial PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=geospatial%20PhD&jobType=phd
+2026-01-30 18:17:50,644 - INFO - OpportunitiesForAfricans: Found 4 for 'geospatial PhD'
+2026-01-30 18:17:54,378 - ERROR - FindAPhD error for 'remote sensing PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=remote%20sensing%20PhD
+2026-01-30 18:18:12,309 - INFO - ScholarshipDB: Found 0 for 'remote sensing PhD'
+2026-01-30 18:18:16,150 - ERROR - AcademicPositions error for 'remote sensing PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=remote%20sensing%20PhD&jobType=phd
+2026-01-30 18:18:23,119 - INFO - OpportunitiesForAfricans: Found 5 for 'remote sensing PhD'
+2026-01-30 18:18:26,048 - ERROR - FindAPhD error for 'space science PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=space%20science%20PhD
+2026-01-30 18:18:41,884 - INFO - ScholarshipDB: Found 0 for 'space science PhD'
+2026-01-30 18:18:45,033 - ERROR - AcademicPositions error for 'space science PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=space%20science%20PhD&jobType=phd
+2026-01-30 18:18:53,202 - INFO - OpportunitiesForAfricans: Found 7 for 'space science PhD'
+2026-01-30 18:18:56,861 - ERROR - FindAPhD error for 'GIS PhD scholarship': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=GIS%20PhD%20scholarship
+2026-01-30 18:19:10,820 - INFO - ScholarshipDB: Found 0 for 'GIS PhD scholarship'
+2026-01-30 18:19:13,742 - ERROR - AcademicPositions error for 'GIS PhD scholarship': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=GIS%20PhD%20scholarship&jobType=phd
+2026-01-30 18:19:22,168 - INFO - OpportunitiesForAfricans: Found 8 for 'GIS PhD scholarship'
+2026-01-30 18:19:24,809 - ERROR - FindAPhD error for 'satellite data PhD': 403 Client Error: Forbidden for url: https://www.findaphd.com/phds/?Keywords=satellite%20data%20PhD
+2026-01-30 18:19:32,506 - INFO - ScholarshipDB: Found 0 for 'satellite data PhD'
+2026-01-30 18:19:36,413 - ERROR - AcademicPositions error for 'satellite data PhD': 403 Client Error: Forbidden for url: https://academicpositions.com/find-jobs?query=satellite%20data%20PhD&jobType=phd
+2026-01-30 18:19:42,624 - INFO - OpportunitiesForAfricans: Found 4 for 'satellite data PhD'
+2026-01-30 18:19:45,109 - INFO - Total results found: 49
+2026-01-30 18:19:45,504 - INFO - New opportunities added: 38
+2026-01-30 18:19:49,266 - INFO - Email sent with 38 opportunities.
+2026-01-30 18:19:49,274 - INFO - Search complete.
